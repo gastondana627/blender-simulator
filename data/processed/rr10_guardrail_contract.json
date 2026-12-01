@@ -23,10 +23,12 @@
       "contributions": "RR-10 Directional Fragility Benchmark (canonical frozen v1.1 corpus, schema.json, manifest_full.json), validate.py, score.py, Paired Directional Robustness (PDR), EC-02/EC-03 methodological rules, output re-scoring, and 10,000-permutation shuffled-pair null analysis"
     },
     "evaluation_and_contract_author": {
-      "name": "Gaston Dana",
+      "name": "Gaston Jay Dana",
       "orcid": "0009-0007-1011-860X",
       "contributions": "Orbiting Minds 3D pipeline, closed-book model sweep execution, and machine-readable guardrail contract packaging"
     },
+    "zenodo_doi": "10.5281/zenodo.24587171",
+    "zenodo_concept_doi": "10.5281/zenodo.24439496",
     "canonical_sha256": "92915008e0431549ff0f7572f8436cf3bd8c3f416050f9dd127423080114785c",
     "source_discussion": "https://awg.osdr.space/t/can-frontier-llms-accurately-interpret-spaceflight-biology-rr-10-benchmark-interactive-3d-viewer/4569",
     "evaluation_scope": "Closed-book model outputs re-scored bit-for-bit by the benchmark author (OMROS LAB) against the canonical frozen v1.1 corpus and score.py. Model API calls were not independently replicated, and evidence-synthesis (provenance-reading) mode was not run in v1.1.",
@@ -138,9 +140,5 @@
       "rule": "Never fabricate NASA OSDR accession numbers (OSD-###), log2FC values, or adjusted p-values (q-values).",
       "severity": "critical"
     }
-  ],
-  "planned_v1_2_diagnostic": {
-    "credit": "@Mym04Tak14",
-    "framework": "Scale-invariant natural-log viscoelastic trajectory diagnostic (ln[S(t)/S_0]) for low-replicate (n=5) directional instability."
-  }
+  ]
 }

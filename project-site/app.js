@@ -18,7 +18,7 @@ const VIDEO_SOURCE = 'assets/Commander-Pip-orbital-habitat-cinematic-sequence.mp
  * 2. Verified Google Scholar Profile URL
  * Replace with your public Google Scholar link once active.
  */
-const GOOGLE_SCHOLAR_URL = 'https://scholar.google.com/citations?view_op=view_citation&hl=en&user=juOv0f0AAAAJ&citation_for_view=juOv0f0AAAAJ:d1gkVwhDpl0C'; 
+const GOOGLE_SCHOLAR_URL = 'https://scholar.google.com/citations?user=juOv0f0AAAAJ'; 
 
 /**
  * 3. NASA GeneLab Analysis Working Group (AWG) Direct Discussion URLs
@@ -261,7 +261,6 @@ function initV11CorpusSummary() {
   const shaShort = document.getElementById('site-v11-sha-short');
   const shaStatus = document.getElementById('site-v11-sha-status');
   const ablationText = document.getElementById('site-v11-ablation-text');
-  const roadmapText = document.getElementById('site-v11-roadmap-text');
 
   const normModel = (name) => (name === 'gemini-3.5-flash-lite' ? 'google/gemini-3.5-flash-lite' : name);
 
@@ -405,11 +404,6 @@ function initV11CorpusSummary() {
           )
           .join(' · ');
         ablationText.innerHTML = `${esc(ab.note)}<br><span class="v11-ablation-runs">${runBits}</span>`;
-      }
-
-      if (roadmapText && data.roadmap_v1_2) {
-        const rm = data.roadmap_v1_2;
-        roadmapText.innerHTML = `<strong>${esc(rm.credit)}</strong> - ${esc(rm.title)} (<code>${esc(rm.formula)}</code>): ${esc(rm.rationale)}`;
       }
 
       // Render Per-Model Summary Cards beneath the scoreboard

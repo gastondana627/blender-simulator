@@ -70,7 +70,6 @@ const v11VerifiedBanner = document.getElementById('v11-verified-banner');
 const v11ContextsBars = document.getElementById('v11-contexts-bars');
 const v11ScoreboardTbody = document.getElementById('v11-scoreboard-tbody');
 const v11AblationNote = document.getElementById('v11-ablation-note');
-const v11RoadmapNote = document.getElementById('v11-roadmap-note');
 let v11SummaryLoaded = false;
 let currentPcaMode = 'cerebellum';
 
@@ -1152,11 +1151,6 @@ function renderV11PublicSummary(data) {
       )
       .join(' · ');
     v11AblationNote.innerHTML = `<strong>Caution-Coached Ablation (440 items):</strong> ${escapeHtml(ab.note)}<br>${summaryBits}`;
-  }
-
-  if (v11RoadmapNote && data.roadmap_v1_2) {
-    const rm = data.roadmap_v1_2;
-    v11RoadmapNote.innerHTML = `<strong>Planned v1.2 Diagnostic (${escapeHtml(rm.credit)}):</strong> ${escapeHtml(rm.title)} (<code>${escapeHtml(rm.formula)}</code>) - ${escapeHtml(rm.rationale)}`;
   }
 }
 

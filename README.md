@@ -90,9 +90,9 @@ The biological foundation of this project is based on the **NASA Rodent Research
 - [Video Walkthrough (YouTube)](https://youtu.be/nmOXcB6kAaQ)
 - [14-Slide Executive Deck](https://docs.google.com/presentation/d/1ULCjimhcRYlGojjiCp9aLXnk8GEH-mGTVUfiIKSJX6c/edit?usp=sharing)
 - [Source code — GitHub](https://github.com/gastondana627/blender-simulator)
-- [Technical Report v1.1.1 (Zenodo DOI: 10.5281/zenodo.24439497)](https://doi.org/10.5281/zenodo.24439497)
+- [Technical Report v1.1.1 (Zenodo DOI: 10.5281/zenodo.24587171; Concept: 10.5281/zenodo.24439496)](https://doi.org/10.5281/zenodo.24587171)
 - [ORCID Profile (0009-0007-1011-860X)](https://orcid.org/0009-0007-1011-860X)
-- [Google Scholar Profile](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=juOv0f0AAAAJ&citation_for_view=juOv0f0AAAAJ:d1gkVwhDpl0C)
+- [Google Scholar Profile](https://scholar.google.com/citations?user=juOv0f0AAAAJ)
 - [Brain AWG Project Post — NASA OSDR AWG Discourse](https://awg.osdr.space/t/can-frontier-llms-accurately-interpret-spaceflight-biology-rr-10-benchmark-interactive-3d-viewer/4569)
 - [AI/ML AWG Project Post — NASA OSDR AWG Discourse](https://awg.osdr.space/t/can-frontier-llms-accurately-interpret-spaceflight-biology-rr-10-benchmark-interactive-3d-viewer/4569)
 - [OSDR ChatBot v1.0.0 — Companion Guardrail Interface](https://osdr-chatbot-kappa.vercel.app)
@@ -298,7 +298,7 @@ All pipeline executions produce standardized artifacts in the `exports/` directo
 If you use this data-to-3D pipeline, procedural generation architecture, or visualization proxy in academic work, benchmarks, or creative simulations, please cite:
 
 ```text
-Dana, G., & Pérez Gallardo, O. R. (2026). Orbiting Minds and the RR-10 v1.1 Directional Fragility Audit: Deterministic Spaceflight Multi-Omics Visualization, Epistemic Calibration Guardrails, and Exploratory World-Model Evaluation (Version 1.1.1, Technical Report OM-TR-2026-01). Zenodo. https://doi.org/10.5281/zenodo.24439497
+Dana, G. J., & Pérez Gallardo, O. R. (2026). Orbiting Minds and the RR-10 v1.1 Directional Fragility Audit: Deterministic Spaceflight Multi-Omics Visualization, Epistemic Calibration Guardrails, and Exploratory World-Model Evaluation (Version 1.1.1, Technical Report OM-TR-2026-01). Zenodo. https://doi.org/10.5281/zenodo.24587171
 ```
 
 ### Primary Research, Benchmark & Dataset Attributions
@@ -315,7 +315,7 @@ Please cite the original research teams, benchmark creator, and NASA Open Scienc
   - Open Science Platform: [NASA GeneLab / Open Science for Life in Space](https://genelab.nasa.gov/)
   - Legacy GeneLab Records: `[Official GeneLab GLDS-568 record — add URL if applicable]`, `[Official GeneLab GLDS-569 record — add URL if applicable]`
 - **Author Profile**:
-  - [Google Scholar Profile](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=juOv0f0AAAAJ&citation_for_view=juOv0f0AAAAJ:d1gkVwhDpl0C)
+  - [Google Scholar Profile](https://scholar.google.com/citations?user=juOv0f0AAAAJ)
 
 ---
 
@@ -330,7 +330,7 @@ Inquiries, discussions, and collaborations across spaceflight biology, AI reason
 - **AI/ML AWG GitHub**: [https://github.com/OpenScienceDataRepo/AI-ML_AWG](https://github.com/OpenScienceDataRepo/AI-ML_AWG)
 - **AWG Projects**: [https://awg.osdr.space/c/awg-projects/20](https://awg.osdr.space/c/awg-projects/20)
 - **Kaggle Profile**: [https://www.kaggle.com/gastondana](https://www.kaggle.com/gastondana)
-- **Google Scholar**: [https://scholar.google.com/citations?view_op=view_citation&hl=en&user=juOv0f0AAAAJ&citation_for_view=juOv0f0AAAAJ:d1gkVwhDpl0C](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=juOv0f0AAAAJ&citation_for_view=juOv0f0AAAAJ:d1gkVwhDpl0C)
+- **Google Scholar**: [https://scholar.google.com/citations?user=juOv0f0AAAAJ](https://scholar.google.com/citations?user=juOv0f0AAAAJ)
 - **Executive Presentation (Google Slides)**: [https://docs.google.com/presentation/d/1ULCjimhcRYlGojjiCp9aLXnk8GEH-mGTVUfiIKSJX6c/preview](https://docs.google.com/presentation/d/1ULCjimhcRYlGojjiCp9aLXnk8GEH-mGTVUfiIKSJX6c/preview)
 - **Executive Presentation (PDF Archive)**: [assets/Orbiting_Minds_RR10_Presentation.pdf](assets/Orbiting_Minds_RR10_Presentation.pdf)
 - **Brain AWG Project Post**: [NASA OSDR AWG Discourse Thread #4569](https://awg.osdr.space/t/can-frontier-llms-accurately-interpret-spaceflight-biology-rr-10-benchmark-interactive-3d-viewer/4569)

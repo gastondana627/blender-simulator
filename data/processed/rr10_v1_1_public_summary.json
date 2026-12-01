@@ -1,5 +1,7 @@
 {
   "schema_version": "1.1.1",
+  "zenodo_doi": "10.5281/zenodo.24587171",
+  "zenodo_concept_doi": "10.5281/zenodo.24439496",
   "benchmark_version": "v1.1",
   "benchmark_name": "RR-10 Evidence-Aware Directional Interpretation — Full OSDR Corpus (OMROS LAB)",
   "benchmark_creator": {
@@ -1036,12 +1038,5 @@
         }
       ]
     }
-  },
-  "roadmap_v1_2": {
-    "status": "planned_secondary_diagnostic",
-    "credit": "@Mym04Tak14 (NASA OSDR AWG)",
-    "title": "Scale-Invariant Natural-Log Viscoelastic Trajectory Diagnostic",
-    "formula": "ln[S(t)/S_0]",
-    "rationale": "Extends v1.1 directional fragility audits to quantify low-replicate (n=5) temporal trajectory instability and hysteresis across spaceflight exposure durations once v1.1 baseline sign-off closes out."
   }
 }
